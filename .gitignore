@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Outputs
+outputs/
+
+# Data (keep but not accidentally committed large files)
+data/*.csv
+
+# VS Code settings
+.vscode/
+
+# Mac/Linux
+.DS_Store
